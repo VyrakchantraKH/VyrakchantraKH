@@ -1,16 +1,25 @@
-## Hi there 👋
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./banner-dark.svg">
+  <img src="./banner-light.svg" alt="Jalermy" width="100%">
+</picture>
 
-<!--
-**VyrakchantraKH/VyrakchantraKH** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### DevOps engineer and developer in Phnom Penh 🇰🇭
 
-Here are some ideas to get you started:
+I run the servers, and I build the things that run on them: web apps, single sign-on, chat, and the occasional game.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Things I've built
+
+| Project | What it is | Made with |
+| :-- | :-- | :-- |
+| [**3D Shooter**](https://github.com/VyrakchantraKH/GAD-3D-Shooter) | Top-down shooter with generated levels, four mission types and a boss fight | Unity, C# |
+| [**ChatMe**](https://github.com/VyrakchantraKH/chatme) | Real-time chat with saved history. One command to run, no build step | Node.js, WebSocket, MySQL |
+| [**OIDC Tester**](https://github.com/VyrakchantraKH/oidctester) | A small app for checking that a ZITADEL login works, using PKCE | Vue, Vite |
+
+## What I work with
+
+**Infrastructure** · Linux, Proxmox, ZITADEL<br>
+**Backend** · Node.js, Laravel, Django, MySQL<br>
+**Frontend** · Vue, Vite, Tailwind CSS<br>
+**Games** · Unity, C#
+
+<sub>The banner is a contribution graph woven like a krama, the Cambodian checked scarf.</sub>
