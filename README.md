@@ -9,63 +9,15 @@ I run the servers, and I build the web and mobile apps that live on them. Most o
 
 ## Tech stack
 
-#### DevOps and infrastructure
-
-<img src="https://img.shields.io/badge/Linux-7a1f35?style=for-the-badge&amp;logo=linux&amp;logoColor=ffe9dc" alt="Linux" height="28">
-<img src="https://img.shields.io/badge/Proxmox-7a1f35?style=for-the-badge&amp;logo=proxmox&amp;logoColor=ffe9dc" alt="Proxmox" height="28">
-<img src="https://img.shields.io/badge/Docker-7a1f35?style=for-the-badge&amp;logo=docker&amp;logoColor=ffe9dc" alt="Docker" height="28">
-<img src="https://img.shields.io/badge/NGINX-7a1f35?style=for-the-badge&amp;logo=nginx&amp;logoColor=ffe9dc" alt="NGINX" height="28">
-<img src="https://img.shields.io/badge/Jenkins-7a1f35?style=for-the-badge&amp;logo=jenkins&amp;logoColor=ffe9dc" alt="Jenkins" height="28">
-<img src="https://img.shields.io/badge/GitHub%20Actions-7a1f35?style=for-the-badge&amp;logo=githubactions&amp;logoColor=ffe9dc" alt="GitHub Actions" height="28">
-<img src="https://img.shields.io/badge/Gitea-7a1f35?style=for-the-badge&amp;logo=gitea&amp;logoColor=ffe9dc" alt="Gitea" height="28">
-<img src="https://img.shields.io/badge/Windows%20Server-7a1f35?style=for-the-badge" alt="Windows Server" height="28">
-
-#### Network and access
-
-<img src="https://img.shields.io/badge/Bastion%20hosts-7a1f35?style=for-the-badge&amp;logo=gnubash&amp;logoColor=ffe9dc" alt="Bastion hosts" height="28">
-<img src="https://img.shields.io/badge/ZITADEL%20SSO-7a1f35?style=for-the-badge" alt="ZITADEL SSO" height="28">
-<img src="https://img.shields.io/badge/OpenID%20Connect-7a1f35?style=for-the-badge&amp;logo=openid&amp;logoColor=ffe9dc" alt="OpenID Connect" height="28">
-<img src="https://img.shields.io/badge/UniFi-7a1f35?style=for-the-badge&amp;logo=ubiquiti&amp;logoColor=ffe9dc" alt="UniFi" height="28">
-
-#### Mobile
-
-<img src="https://img.shields.io/badge/React%20Native-7a1f35?style=for-the-badge&amp;logo=react&amp;logoColor=ffe9dc" alt="React Native" height="28">
-<img src="https://img.shields.io/badge/Expo-7a1f35?style=for-the-badge&amp;logo=expo&amp;logoColor=ffe9dc" alt="Expo" height="28">
-<img src="https://img.shields.io/badge/TypeScript-7a1f35?style=for-the-badge&amp;logo=typescript&amp;logoColor=ffe9dc" alt="TypeScript" height="28">
-
-#### Frontend
-
-<img src="https://img.shields.io/badge/Vue-7a1f35?style=for-the-badge&amp;logo=vuedotjs&amp;logoColor=ffe9dc" alt="Vue" height="28">
-<img src="https://img.shields.io/badge/Next.js-7a1f35?style=for-the-badge&amp;logo=nextdotjs&amp;logoColor=ffe9dc" alt="Next.js" height="28">
-<img src="https://img.shields.io/badge/Vite-7a1f35?style=for-the-badge&amp;logo=vite&amp;logoColor=ffe9dc" alt="Vite" height="28">
-<img src="https://img.shields.io/badge/Tailwind%20CSS-7a1f35?style=for-the-badge&amp;logo=tailwindcss&amp;logoColor=ffe9dc" alt="Tailwind CSS" height="28">
-
-#### Backend
-
-<img src="https://img.shields.io/badge/Node.js-7a1f35?style=for-the-badge&amp;logo=nodedotjs&amp;logoColor=ffe9dc" alt="Node.js" height="28">
-<img src="https://img.shields.io/badge/NestJS-7a1f35?style=for-the-badge&amp;logo=nestjs&amp;logoColor=ffe9dc" alt="NestJS" height="28">
-<img src="https://img.shields.io/badge/Express-7a1f35?style=for-the-badge&amp;logo=express&amp;logoColor=ffe9dc" alt="Express" height="28">
-<img src="https://img.shields.io/badge/Laravel-7a1f35?style=for-the-badge&amp;logo=laravel&amp;logoColor=ffe9dc" alt="Laravel" height="28">
-<img src="https://img.shields.io/badge/Django-7a1f35?style=for-the-badge&amp;logo=django&amp;logoColor=ffe9dc" alt="Django" height="28">
-<img src="https://img.shields.io/badge/Python-7a1f35?style=for-the-badge&amp;logo=python&amp;logoColor=ffe9dc" alt="Python" height="28">
-<img src="https://img.shields.io/badge/PHP-7a1f35?style=for-the-badge&amp;logo=php&amp;logoColor=ffe9dc" alt="PHP" height="28">
-
-#### Data
-
-<img src="https://img.shields.io/badge/PostgreSQL-7a1f35?style=for-the-badge&amp;logo=postgresql&amp;logoColor=ffe9dc" alt="PostgreSQL" height="28">
-<img src="https://img.shields.io/badge/MySQL-7a1f35?style=for-the-badge&amp;logo=mysql&amp;logoColor=ffe9dc" alt="MySQL" height="28">
-<img src="https://img.shields.io/badge/Redis-7a1f35?style=for-the-badge&amp;logo=redis&amp;logoColor=ffe9dc" alt="Redis" height="28">
-<img src="https://img.shields.io/badge/SQLite-7a1f35?style=for-the-badge&amp;logo=sqlite&amp;logoColor=ffe9dc" alt="SQLite" height="28">
-
-#### AI and vision
-
-<img src="https://img.shields.io/badge/OpenCV-7a1f35?style=for-the-badge&amp;logo=opencv&amp;logoColor=ffe9dc" alt="OpenCV" height="28">
-<img src="https://img.shields.io/badge/ONNX-7a1f35?style=for-the-badge&amp;logo=onnx&amp;logoColor=ffe9dc" alt="ONNX" height="28">
-<img src="https://img.shields.io/badge/Open%20WebUI-7a1f35?style=for-the-badge" alt="Open WebUI" height="28">
-
-#### Games
-
-<img src="https://img.shields.io/badge/Unity-7a1f35?style=for-the-badge&amp;logo=unity&amp;logoColor=ffe9dc" alt="Unity" height="28">
-<img src="https://img.shields.io/badge/C%23-7a1f35?style=for-the-badge&amp;logo=dotnet&amp;logoColor=ffe9dc" alt="C#" height="28">
+| | |
+| :-- | :-- |
+| **DevOps and infrastructure** | ![Linux](https://img.shields.io/badge/Linux-7a1f35?style=flat-square&logo=linux&logoColor=ffe9dc) ![Proxmox](https://img.shields.io/badge/Proxmox-7a1f35?style=flat-square&logo=proxmox&logoColor=ffe9dc) ![Docker](https://img.shields.io/badge/Docker-7a1f35?style=flat-square&logo=docker&logoColor=ffe9dc) ![NGINX](https://img.shields.io/badge/NGINX-7a1f35?style=flat-square&logo=nginx&logoColor=ffe9dc) ![Jenkins](https://img.shields.io/badge/Jenkins-7a1f35?style=flat-square&logo=jenkins&logoColor=ffe9dc) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-7a1f35?style=flat-square&logo=githubactions&logoColor=ffe9dc) ![Gitea](https://img.shields.io/badge/Gitea-7a1f35?style=flat-square&logo=gitea&logoColor=ffe9dc) ![Windows Server](https://img.shields.io/badge/Windows%20Server-7a1f35?style=flat-square) |
+| **Network and access** | ![Bastion hosts](https://img.shields.io/badge/Bastion%20hosts-7a1f35?style=flat-square&logo=gnubash&logoColor=ffe9dc) ![ZITADEL SSO](https://img.shields.io/badge/ZITADEL%20SSO-7a1f35?style=flat-square) ![OpenID Connect](https://img.shields.io/badge/OpenID%20Connect-7a1f35?style=flat-square&logo=openid&logoColor=ffe9dc) ![UniFi](https://img.shields.io/badge/UniFi-7a1f35?style=flat-square&logo=ubiquiti&logoColor=ffe9dc) |
+| **Mobile** | ![React Native](https://img.shields.io/badge/React%20Native-7a1f35?style=flat-square&logo=react&logoColor=ffe9dc) ![Expo](https://img.shields.io/badge/Expo-7a1f35?style=flat-square&logo=expo&logoColor=ffe9dc) ![TypeScript](https://img.shields.io/badge/TypeScript-7a1f35?style=flat-square&logo=typescript&logoColor=ffe9dc) |
+| **Frontend** | ![Vue](https://img.shields.io/badge/Vue-7a1f35?style=flat-square&logo=vuedotjs&logoColor=ffe9dc) ![Next.js](https://img.shields.io/badge/Next.js-7a1f35?style=flat-square&logo=nextdotjs&logoColor=ffe9dc) ![Vite](https://img.shields.io/badge/Vite-7a1f35?style=flat-square&logo=vite&logoColor=ffe9dc) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-7a1f35?style=flat-square&logo=tailwindcss&logoColor=ffe9dc) |
+| **Backend** | ![Node.js](https://img.shields.io/badge/Node.js-7a1f35?style=flat-square&logo=nodedotjs&logoColor=ffe9dc) ![NestJS](https://img.shields.io/badge/NestJS-7a1f35?style=flat-square&logo=nestjs&logoColor=ffe9dc) ![Express](https://img.shields.io/badge/Express-7a1f35?style=flat-square&logo=express&logoColor=ffe9dc) ![Laravel](https://img.shields.io/badge/Laravel-7a1f35?style=flat-square&logo=laravel&logoColor=ffe9dc) ![Django](https://img.shields.io/badge/Django-7a1f35?style=flat-square&logo=django&logoColor=ffe9dc) ![Python](https://img.shields.io/badge/Python-7a1f35?style=flat-square&logo=python&logoColor=ffe9dc) ![PHP](https://img.shields.io/badge/PHP-7a1f35?style=flat-square&logo=php&logoColor=ffe9dc) |
+| **Data** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-7a1f35?style=flat-square&logo=postgresql&logoColor=ffe9dc) ![MySQL](https://img.shields.io/badge/MySQL-7a1f35?style=flat-square&logo=mysql&logoColor=ffe9dc) ![Redis](https://img.shields.io/badge/Redis-7a1f35?style=flat-square&logo=redis&logoColor=ffe9dc) ![SQLite](https://img.shields.io/badge/SQLite-7a1f35?style=flat-square&logo=sqlite&logoColor=ffe9dc) |
+| **AI and vision** | ![OpenCV](https://img.shields.io/badge/OpenCV-7a1f35?style=flat-square&logo=opencv&logoColor=ffe9dc) ![ONNX](https://img.shields.io/badge/ONNX-7a1f35?style=flat-square&logo=onnx&logoColor=ffe9dc) ![Open WebUI](https://img.shields.io/badge/Open%20WebUI-7a1f35?style=flat-square) |
+| **Games** | ![Unity](https://img.shields.io/badge/Unity-7a1f35?style=flat-square&logo=unity&logoColor=ffe9dc) ![C#](https://img.shields.io/badge/C%23-7a1f35?style=flat-square&logo=dotnet&logoColor=ffe9dc) |
 
 <sub>The banner is a contribution graph woven like a krama, the Cambodian checked scarf.</sub>
